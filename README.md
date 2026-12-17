@@ -320,7 +320,7 @@ keys. Build on it; don't treat it as a drop-in "GTM OS." Contributions welcome �
 
 Part of a portfolio of **governed, AI-native GTM systems** — reference implementations and reusable patterns extracted from a private production stack. In that system this is the provider-portable pipeline that turns a plain-English brief into a sequencer-ready list.
 
-**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)**
+**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)** · Built by [Kai Karlstrom](https://kaikarlstrom.com)
 
 Works with:
 - [gtm-research](https://github.com/kkrlstrm/gtm-research) — supplies cached, source-verified enrichment
